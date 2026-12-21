@@ -11,7 +11,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem. Phase 3 Tranc
 ## Install
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-tracing-otlp.git", from: "0.4.0")
+.package(url: "https://github.com/bare-swift/swift-tracing-otlp.git", from: "0.5.0")
 ```
 
 ```swift
